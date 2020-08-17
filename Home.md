@@ -1,9 +1,3 @@
-(sawaタスク？)
-- viを入れよ
-- 最悪nano http://dotnsf.blog.jp/archives/1066662653.html
-
------
-
 ## 1部 GitHub公開までの一連の流れ
 
 前提:バージョン管理システムでgitを主に使う。GitHubかGitLabになるかはテーマによる。昔はsvnだった。
