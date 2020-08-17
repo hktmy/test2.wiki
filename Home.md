@@ -1,4 +1,4 @@
-(澤田タスク？)
+(sawaタスク？)
 - viを入れよ
 - 最悪nano http://dotnsf.blog.jp/archives/1066662653.html
 
